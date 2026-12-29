@@ -1,9 +1,9 @@
 <!-- NEON CYBERSECURITY PROFILE -->
 
-<p align="center">
-  <img src="banner.png" width="100%" alt="Sakshi Pingle Cybersecurity Banner"/>
-</p>
 
+![Sakshi Pingle Cybersecurity Banner](https://raw.githubusercontent.com/SakshiPingle122/SakshiPingle122/main/banner.png)
+
+## ⚡ SYSTEM INITIALIZED ⚡
 <h2 align="center">⚡ SYSTEM INITIALIZED ⚡</h2>
 
 <p align="center">
