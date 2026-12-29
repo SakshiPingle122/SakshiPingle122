@@ -3,7 +3,7 @@
 
 [![Sakshi's Banner](./banner.svg)](https://github.com/SakshiPingle122)
 
-## ⚡ SYSTEM INITIALIZED ⚡
+
 <h2 align="center">⚡ SYSTEM INITIALIZED ⚡</h2>
 
 <p align="center">
