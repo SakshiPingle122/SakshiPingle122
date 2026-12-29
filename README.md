@@ -84,15 +84,8 @@ Hello! I'm Sakshi, a Computer Engineering graduate passionate about cybersecurit
 ## 📊 05. GITHUB ANALYTICS
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SakshiPingle122&show_icons=true&theme=tokyonight&hide_border=true&title_color=00D9FF" alt="GitHub Statistics"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiPingle122&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=SakshiPingle122&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=SakshiPingle122&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics" height="165" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=SakshiPingle122&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
 </p>
 
 ## 🧰 06. TOOLS & TECHNOLOGIES
