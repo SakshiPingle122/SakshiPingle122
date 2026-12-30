@@ -1,7 +1,7 @@
 <!-- NEON CYBERSECURITY PROFILE -->
 
 
-[![Sakshi's Banner](./banner.svg)](https://github.com/SakshiPingle122)
+[![Sakshi Banner](./banner.svg)](https://github.com/SakshiPingle122)
 
 
 <h2 align="center">⚡ SYSTEM INITIALIZED ⚡</h2>
