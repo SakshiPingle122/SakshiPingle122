@@ -3,7 +3,6 @@
 [![Sakshi's Banner](./banner.svg?v=3)](https://github.com/SakshiPingle122)
 
 
-<h2 align="center">⚡ SYSTEM INITIALIZED ⚡</h2>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+Cybersecurity+Space;Learning+Ethical+Hacking;Exploring+SOC+Operations;Network+Security+%7C+Python;Learn+%7C+Build+%7C+Defend" alt="Typing SVG"/>
